@@ -1,0 +1,26 @@
+name: Manual Windows build
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install locked dependencies
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+      - name: Test and package
+        shell: pwsh
+        run: .\build_windows.ps1 -Name IncidentAI-Panda
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IncidentAI-Panda-Windows
+          path: dist/IncidentAI-Panda
