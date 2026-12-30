@@ -4,6 +4,10 @@
 
 A local Windows desktop application for the IIT Madras FedEx SMART Center Hackathon. IncidentAI collects evidence from unfamiliar technical incidents, prepares a reviewable diagnosis when an LLM is available, and records a human decision. **It has no remediation executor.**
 
+## Download for Windows
+
+Download the ZIP from [GitHub Releases](https://github.com/deepeshthodeti22/INSIDENT-AI/releases/tag/v0.1.0-panda), verify it against SHA256SUMS.txt, and extract the entire folder. Run `IncidentAI-Panda.exe` beside its `_internal` folder. The MVP is unsigned; review its source and limitations before use.
+
 ## Quick start
 
 Python **3.12** and a local writable application folder are required. From this directory:
@@ -127,3 +131,7 @@ The 600-record cap is shared across sources. Overlong sources are evenly sampled
 ## Panda release verification
 
 41 tests passed before packaging. The new Panda EXE passed all five bundled examples, partial-coverage/export exclusion checks and desktop startup/shutdown. Existing EXEs and input fixtures were unchanged. Native interactive UI checks remain incomplete; live-provider diagnosis is untested. See CONTRIBUTING.md and SECURITY.md.
+
+## GitHub build workflow
+
+In Actions, choose **Manual Windows build** and select **Run workflow** to run tests and create a Windows artifact on a GitHub-hosted runner. This workflow is manual-only; publishing a commit does not trigger dependency installation.
