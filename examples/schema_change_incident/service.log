@@ -1,0 +1,4 @@
+2025-05-01T10:00:00Z INFO orders-api success_rate=100
+2025-05-01T10:02:00Z INFO migration 42 renamed customers.email to customers.email_address
+2025-05-01T10:03:00Z ERROR orders-api SELECT email FROM customers: column email does not exist
+2025-05-01T10:03:02Z ERROR gateway /orders returned HTTP 500 request_id=demo-001

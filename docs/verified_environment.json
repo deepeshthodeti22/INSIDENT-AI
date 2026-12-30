@@ -1,0 +1,13 @@
+{
+  "python": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+  "PySide6": "6.8.3",
+  "pydantic_ai": "1.0.15",
+  "pydantic": "2.11.9",
+  "sklearn": "1.6.1",
+  "networkx": "3.4.2",
+  "git": "3.1.45",
+  "pytest": "8.4.2",
+  "PyInstaller": "6.16.0",
+  "dotenv": "1.1.1",
+  "sqlite3": "stdlib"
+}

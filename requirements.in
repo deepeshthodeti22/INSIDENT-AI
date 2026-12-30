@@ -1,0 +1,10 @@
+# Direct requested dependencies. requirements.txt freezes the verified environment.
+pyside6-essentials
+pydantic-ai-slim[openai]
+pydantic
+scikit-learn
+networkx
+gitpython
+pytest
+pyinstaller
+python-dotenv

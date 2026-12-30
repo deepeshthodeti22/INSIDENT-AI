@@ -1,0 +1,4 @@
+2025-05-02T09:00:00Z INFO gateway baseline upstream_latency_ms=35
+2025-05-02T09:05:00Z ERROR inventory upstream timeout after 5000ms
+2025-05-02T09:05:01Z ERROR gateway /inventory HTTP 503
+2025-05-02T09:06:00Z WARN missing upstream health evidence; timeout alone cannot identify root cause

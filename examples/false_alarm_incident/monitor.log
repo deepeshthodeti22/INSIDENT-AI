@@ -1,0 +1,4 @@
+2025-05-05T07:00:00Z INFO scheduled synthetic alert test started; alert_id=demo-test-12
+2025-05-05T07:00:02Z WARN synthetic alert fired as expected; label=test
+2025-05-05T07:00:03Z INFO independent health probe HTTP 200; success_rate=100; errors=0
+2025-05-05T07:01:00Z INFO scheduled synthetic alert test completed; no production impact observed

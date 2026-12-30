@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>IncidentAI panda — original local vector mark</title>
+
+<circle cx="67" cy="68" r="34" fill="#202020" stroke="#4c4c4c" stroke-width="4"/>
+<circle cx="189" cy="68" r="34" fill="#202020" stroke="#4c4c4c" stroke-width="4"/>
+<ellipse cx="128" cy="139" rx="90" ry="79" fill="#f1eee7"/>
+<ellipse cx="89" cy="130" rx="24" ry="30" transform="rotate(24 89 130)" fill="#202020"/>
+<ellipse cx="167" cy="130" rx="24" ry="30" transform="rotate(-24 167 130)" fill="#202020"/>
+<ellipse cx="96" cy="128" rx="7" ry="9" fill="#f1eee7"/>
+<ellipse cx="160" cy="128" rx="7" ry="9" fill="#f1eee7"/>
+<circle cx="98" cy="130" r="3" fill="#202020"/>
+<circle cx="158" cy="130" r="3" fill="#202020"/>
+<path d="M116 158 Q128 152 140 158 Q139 170 128 173 Q117 170 116 158Z" fill="#202020"/>
+<path d="M128 172 V181 M111 180 Q119 188 128 181 Q137 188 145 180" fill="none" stroke="#202020" stroke-width="5" stroke-linecap="round"/>
+<rect x="116" y="202" width="24" height="5" rx="2.5" fill="#d4b4ca"/>
+</svg>

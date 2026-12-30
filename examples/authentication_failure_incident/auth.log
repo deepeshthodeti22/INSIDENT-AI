@@ -1,0 +1,4 @@
+2025-05-03T12:00:00Z INFO authentication successful for demo service
+2025-05-03T12:05:00Z ERROR token expired; HTTP 401; token=demo-secret-for-redaction
+2025-05-03T12:05:10Z ERROR retry HTTP 401; contact=demo@example.com
+2025-05-03T12:06:00Z WARN refresh workflow evidence unavailable
